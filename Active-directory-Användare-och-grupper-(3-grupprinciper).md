@@ -2,7 +2,7 @@
 
 Gå in i: Grupprinciphantering - Skog : colo.rs - Domäner - colo.rs - grupprincipobjekt i colo.rs 
 skapade en ny gruppprincip med namn "BronzeGBO".
-Gick in i Bronze mappen i colo.rs och läkade gupprincipen jag skapat.
+Gick in i Bronze mappen i colo.rs och läkade grupprincipen jag skapat.
 Gå in BronzeGBO filen och lägg till alla Bronze grupper (east - west grupperna)
 
 ladda hem en bild och lägg in den I lokal disk C.
